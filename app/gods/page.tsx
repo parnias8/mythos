@@ -84,7 +84,7 @@ export default function GodsPage() {
         <h1
           className="
             text-center
-            font-[family-name:var(--font-montage)]
+            font-(family-name:--font-montage)
             text-4xl md:text-6xl
             tracking-[0.12em]
             mb-14 md:mb-16
