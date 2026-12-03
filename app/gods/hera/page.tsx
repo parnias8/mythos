@@ -8,7 +8,7 @@ export default function HeraPage() {
 
       <GodPage
        name="HERA"
-        image= "public/images/gods/hera.png"
+        image= "/images/gods/hera.png"
         backstory="Hera is the queen of the Olympian gods and goddess of marriage, women, and family. Daughter of Cronus and Rhea, she helped her siblings overthrow the Titans and became queen of Olympus as the wife of Zeus. Known for her majesty and fierce pride, Hera was a powerful protector of marriage and legitimate heirs. Her myths often portray her defending her position among the gods while confronting Zeus's many affairs."
         domains="Marriage · Women · Family · Queenship · Childbirth"
         symbols="Peacock · Pomegranate · Diadem · Cow"
