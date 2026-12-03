@@ -35,7 +35,7 @@ const gods = [
   },
   {
     name: "HERMES",
-    image: "/images/gods/Hermes.jpeg",
+    image: "/images/gods/hermes.jpeg",
     href: "/gods/hermes",
   },
   {
