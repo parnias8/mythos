@@ -41,7 +41,7 @@ export default function HeroesPage() {
           px-5 md:px-12
           pt-12 md:pt-16
           pb-24
-          bg-[url('/images/stars.png')]
+          bg-[url('/images/stars.jpeg')]
           bg-cover bg-center
         "
       >

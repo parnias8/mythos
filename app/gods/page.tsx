@@ -78,7 +78,7 @@ export default function GodsPage() {
           px-4 sm:px-6 md:px-10 lg:px-12
           pt-10 sm:pt-12 md:pt-16
           pb-16 sm:pb-20 md:pb-24
-          bg-[url('/images/stars.png')]
+          bg-[url('/images/stars.jpeg')]
           bg-cover bg-center
         "
       >

@@ -8,7 +8,7 @@ export default function Home() {
       className="
         min-h-screen
         bg-[#00030d]
-        bg-[url('/images/stars.png')]
+        bg-[url('/images/stars.jpeg')]
         bg-cover
         bg-center
         bg-fixed
