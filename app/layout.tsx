@@ -1,6 +1,8 @@
+
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 const montage = localFont({
   src: "./fonts/MontageSerifFont-Regular.ttf",
@@ -19,7 +21,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={montage.variable}>{children}</body>
+      <body className={montage.variable}>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
