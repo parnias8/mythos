@@ -19,8 +19,10 @@ export default function GodCard({
     <Link
       href={href}
       className="
-        group relative block h-[440px]
-        overflow-hidden rounded-[80px]
+        group relative block
+        h-[340px] sm:h-[390px] md:h-[420px] lg:h-[440px]
+        overflow-hidden
+        rounded-[38px] sm:rounded-[55px] lg:rounded-[80px]
         border border-white/20
         bg-[#080b14]
         cursor-pointer
@@ -29,58 +31,61 @@ export default function GodCard({
       {/* Statue */}
       <div className="
         absolute inset-x-0
-        top-0 bottom-[90px]
+        top-0 bottom-[76px] sm:bottom-[85px] md:bottom-[90px]
         overflow-hidden
       ">
         <Image
           src={image}
           alt={name}
           fill
-          sizes="(max-width: 768px) 100vw, 50vw"
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="
-            object-contain p-5
+            object-contain
+            p-3 sm:p-4 md:p-5
             transition-all duration-700 ease-in-out
-            group-hover:scale-105
-            group-hover:blur-[3px]
+            md:group-hover:scale-105
+            md:group-hover:blur-[3px]
           "
         />
 
         {/* Dark overlay */}
         <div className="
           absolute inset-0
-          bg-black/0
+          bg-black/30 md:bg-black/0
           transition-all duration-700
-          group-hover:bg-black/55
+          md:group-hover:bg-black/55
         " />
 
         {/* Description */}
-        <div className="
-          absolute inset-0
-          z-10
-          flex items-center justify-center
-          px-10
-          opacity-0
-          transition-all duration-500 ease-in-out
-          group-hover:opacity-100
-        ">
-          <p className="
-            max-w-[380px]
-            text-center
-            text-white/90
-            text-lg md:text-xl
-            leading-relaxed
-            tracking-wide
-            drop-shadow-lg
+        {description && (
+          <div className="
+            absolute inset-0 z-10
+            flex items-center justify-center
+            px-5 sm:px-8 md:px-10
+            opacity-100
+            md:opacity-0
+            transition-all duration-500 ease-in-out
+            md:group-hover:opacity-100
           ">
-            {description}
-          </p>
-        </div>
+            <p className="
+              max-w-[380px]
+              text-center
+              text-white/90
+              text-sm sm:text-base md:text-xl
+              leading-relaxed
+              tracking-wide
+              drop-shadow-lg
+            ">
+              {description}
+            </p>
+          </div>
+        )}
       </div>
 
       {/* Name */}
       <div className="
         absolute bottom-0 inset-x-0
-        h-[90px]
+        h-[76px] sm:h-[85px] md:h-[90px]
         z-20
         flex items-center justify-center
         border-t border-white/10
@@ -89,11 +94,13 @@ export default function GodCard({
       ">
         <h2 className="
           font-[family-name:var(--font-montage)]
-          text-3xl md:text-4xl
-          tracking-[0.18em]
+          text-xl sm:text-2xl md:text-4xl
+          tracking-[0.12em] md:tracking-[0.18em]
           text-white
+          text-center
+          px-2
           transition-all duration-500
-          group-hover:tracking-[0.24em]
+          md:group-hover:tracking-[0.24em]
         ">
           {name}
         </h2>

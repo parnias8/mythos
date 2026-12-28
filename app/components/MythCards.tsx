@@ -17,9 +17,13 @@ export default function MythCards({
     <Link
       href={href}
       className="
-        group relative block h-[440px]
-        overflow-hidden rounded-[80px]
-        border border-white/20 cursor-pointer
+        group relative block
+        w-full
+        h-[340px] sm:h-[380px] md:h-[400px] lg:h-[440px]
+        overflow-hidden
+        rounded-[38px] sm:rounded-[55px] lg:rounded-[80px]
+        border border-white/20
+        cursor-pointer
       "
     >
       {/* Sculpture */}
@@ -27,15 +31,20 @@ export default function MythCards({
         src={image}
         alt={title}
         fill
-        sizes="(max-width: 768px) 100vw, 33vw"
+        sizes="
+          (max-width: 640px) 100vw,
+          (max-width: 1024px) 50vw,
+          33vw
+        "
         className="
           object-cover
           transition-all duration-700 ease-in-out
           group-hover:blur-[2px]
+          md:group-hover:scale-105
         "
       />
 
-      {/* Permanent black overlay + hover darkening */}
+      {/* Permanent overlay */}
       <div
         className="
           absolute inset-0 z-10
@@ -45,23 +54,35 @@ export default function MythCards({
         "
       />
 
-      {/* Centered title */}
+      {/* Mobile title gradient */}
+      <div
+        className="
+          absolute inset-x-0 bottom-0 z-10
+          h-32
+          bg-gradient-to-t from-black/70 to-transparent
+          md:hidden
+        "
+      />
+
+      {/* Title */}
       <div
         className="
           absolute inset-0 z-20
           flex items-center justify-center
-          opacity-0
+          opacity-100
+          md:opacity-0
           transition-opacity duration-500 ease-in-out
-          group-hover:opacity-100
+          md:group-hover:opacity-100
         "
       >
         <h2
           className="
             text-center
             font-[family-name:var(--font-montage)]
-            text-4xl md:text-5xl
+            text-3xl sm:text-4xl md:text-5xl
             tracking-wider
             text-white
+            drop-shadow-lg
           "
         >
           {title}
