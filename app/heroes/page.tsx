@@ -32,38 +32,44 @@ const heroes = [
 
 export default function HeroesPage() {
   return (
-    <main className="min-h-screen bg-[#00030d] text-white">
+    <main className="min-h-screen w-full overflow-x-hidden bg-[#00030d] text-white">
       <Navbar />
 
       <section
         className="
           min-h-screen
-          px-5 md:px-12
-          pt-12 md:pt-16
-          pb-24
-          bg-[url('/images/stars.jpeg')]
+          w-full
+          px-4 sm:px-6 md:px-10 lg:px-12
+          pt-10 sm:pt-12 md:pt-16
+          pb-16 sm:pb-20 md:pb-24
+          bg-[url('/images/stars.jpg')]
           bg-cover bg-center
         "
       >
+        {/* Heading */}
         <h1
           className="
             text-center
             font-[family-name:var(--font-montage)]
-            text-4xl md:text-6xl
+            text-3xl sm:text-4xl md:text-5xl lg:text-6xl
             tracking-[0.12em]
-            mb-14 md:mb-16
+            mb-10 sm:mb-12 md:mb-16
           "
         >
           THE HEROES
         </h1>
 
+        {/* Hero Cards */}
         <div
           className="
+            w-full
             max-w-[1100px]
             mx-auto
-            grid grid-cols-1
-            md:grid-cols-2
-            gap-8 md:gap-10
+            grid
+            grid-cols-1
+            sm:grid-cols-2
+            lg:grid-cols-3
+            gap-6 sm:gap-7 md:gap-8 lg:gap-10
           "
         >
           {heroes.map((hero) => (

@@ -72,7 +72,7 @@ export default function GodPage({
           px-3 sm:px-5 md:px-12
           pt-20 sm:pt-24 md:pt-28
           pb-16 md:pb-32
-          bg-[url('/images/stars.jpeg')]
+          bg-[url('/images/stars.jpg')]
           bg-cover bg-center
           bg-scroll md:bg-fixed
         "

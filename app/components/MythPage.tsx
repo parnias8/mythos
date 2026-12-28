@@ -63,7 +63,7 @@ export default function MythPage({
           px-5 md:px-12
           pt-24 md:pt-28
           pb-32
-          bg-[url('/images/stars.jpeg')]
+          bg-[url('/images/stars.jpg')]
           bg-cover bg-center bg-fixed
         "
       >
